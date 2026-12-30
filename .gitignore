@@ -1,0 +1,24 @@
+# Go build outputs
+/bin/
+/prjenv
+*.test
+/coverage.out
+
+# Local registries, mounts, and demo checkouts
+/project-config/
+/.project-config/
+/projects.toml
+/projects.*.toml
+!/projects.example.toml
+/demo-repos/
+compose.prjenv.yaml
+
+# Local credentials and environment files
+/private/
+.env
+.env.*
+!.env.example
+auth.json
+.credentials.json
+
+.DS_Store

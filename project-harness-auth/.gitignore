@@ -1,0 +1,5 @@
+# Add-on build outputs and staged credentials
+/bin/
+/prjauth
+/private/
+/exports/
